@@ -1,0 +1,14 @@
+.git
+.gitignore
+.assetsignore
+.wrangler
+.cursor
+.DS_Store
+wrangler.jsonc
+PROJECT-STATUS.md
+BRANDBOOK.md
+gormonel-pages.zip
+CNAME
+*.md
+*.zip
+*.log
